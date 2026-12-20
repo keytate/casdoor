@@ -391,6 +391,7 @@ func Start() {
 				},
 				// Prefer strong elliptic curves
 				CurvePreferences: []tls.CurveID{
+					tls.X25519MLKEM768,
 					tls.X25519,
 					tls.CurveP256,
 					tls.CurveP384,
